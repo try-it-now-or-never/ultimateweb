@@ -1,0 +1,22 @@
+name: Import third video
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download archive
+        run: curl -sS -L -X POST -o /tmp/import.tgz https://temp.sh/fakTm/ultimateweb-video3.tar.gz
+      - name: Verify archive
+        run: echo "fa23f25954c8c39fc800fb02000211b63bd97b2c99b09e17725c6e7d60b8b68a  /tmp/import.tgz" | sha256sum -c -
+      - name: Extract and commit
+        run: |
+          tar -xzf /tmp/import.tgz -C .
+          git add video/zastav-cas.mp4 pages/zastav-cas-b64.txt pages/video.html video.html worker.js freebuff.manifest.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add third video Zastavil cas to video page"
+          git push
