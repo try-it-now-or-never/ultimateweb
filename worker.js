@@ -1,6 +1,7 @@
 import videoPage from "./pages/video.html";
 import klukB64 from "./pages/video-b64.txt";
 import znamkyB64 from "./pages/spatne-znamky-b64.txt";
+import casB64 from "./pages/zastav-cas-b64.txt";
 
 function decodeBase64(text) {
   const clean = text.replace(/\s+/g, "");
@@ -13,6 +14,7 @@ function decodeBase64(text) {
 const VIDEOS = new Map([
   ["/video/kluk-youtuber.mp4", decodeBase64(klukB64)],
   ["/video/spatne-znamky.mp4", decodeBase64(znamkyB64)],
+  ["/video/zastav-cas.mp4", decodeBase64(casB64)],
 ]);
 
 const GROQ_URL = "https://api.groq.com/openai/v1/chat/completions";

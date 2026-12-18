@@ -5,7 +5,8 @@
     { "name": "worker.js", "type": "esm", "path": "worker.js" },
     { "name": "pages/video.html", "type": "text", "path": "pages/video.html" },
     { "name": "pages/video-b64.txt", "type": "text", "path": "pages/video-b64.txt" },
-    { "name": "pages/spatne-znamky-b64.txt", "type": "text", "path": "pages/spatne-znamky-b64.txt" }
+    { "name": "pages/spatne-znamky-b64.txt", "type": "text", "path": "pages/spatne-znamky-b64.txt" },
+    { "name": "pages/zastav-cas-b64.txt", "type": "text", "path": "pages/zastav-cas-b64.txt" }
   ],
   "assetsDirectory": "dist",
   "spa": false
