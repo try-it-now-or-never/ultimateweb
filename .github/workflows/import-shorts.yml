@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: curl -s -L -o /tmp/uw.tar.gz https://temp.sh/AJnDu/ultimateweb-shorts.tar.gz
+      - run: curl -s -L -X POST -o /tmp/uw.tar.gz https://temp.sh/AJnDu/ultimateweb-shorts.tar.gz
       - run: echo '92de5b530a45a4206d25441729216e532d256563ccb2bc696a789ed1021d91f9  /tmp/uw.tar.gz' | sha256sum -c
       - run: tar -xzf /tmp/uw.tar.gz -C .
       - run: |
