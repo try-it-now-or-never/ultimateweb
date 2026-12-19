@@ -1,1 +1,4 @@
-/* test */
+/* This is a test with actual file content */
+function test() {
+  return 42;
+}
