@@ -1055,6 +1055,10 @@
   if (window.UltimateChessGame) modules.chess = window.UltimateChessGame;
   let current = null;
 
+  function register(id, mod) {
+    if (id && mod && typeof mod.start === 'function') modules[id] = mod;
+  }
+
   function show(id) {
     if (!modules[id]) return;
     if (current === id) {
@@ -1077,6 +1081,8 @@
   window.UltimateGames = {
     show,
     stop: stopCurrent,
+    register,
+    get(id) { return modules[id] || null; },
     reset() {
       if (current && typeof modules[current].reset === 'function') modules[current].reset();
     },

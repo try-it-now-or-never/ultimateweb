@@ -8,12 +8,12 @@ Web na jednom místě: Wikipedie, hledání na webu, hry, zprávy, počasí, Pas
 
 - **Wikipedie** – hledání a čtení článků v češtině i angličtině.
 - **Hledání** – otevře výsledky Googlu, Bingu nebo DuckDuckGo.
-- **Hry** – Tycoon, 2D tanky, Had, Piškvorky a Šachy.
+- **Hry** – Tycoon, 2D tanky, Had, Piškvorky, Šachy, Světelný obvod, Nádraží, Balon nad Vltavou, Paměť, Slovosběr a Sejf. Hry jdou otevřít i odkazem, např. `#hry/obvod`.
 - **Zprávy** – aktuální zprávy z Česka a ze světa z veřejných RSS kanálů.
 - **Počasí** – aktuální počasí a předpověď na 3 dny.
 - **Pass** – XP za aktivní čas, úrovně, mince a odměny zdarma.
 - **Obchod** – barvy vzhledu, odznaky, rámečky, efekty a přezdívka za mince z Passu.
-- **Videa** – přehrávání videí přímo na webu.
+- **Videa** – tři krátká videa ke zhlédnutí a stažení.
 - **AI chat** – odpovědi přes Groq. Pro všechny návštěvníky funguje sdílený klíč na serveru, v nastavení lze volitelně použít vlastní klíč.
 
 Vše je zdarma a bez registrace. Data z Passu, obchodu a nastavení se ukládají jen v prohlížeči návštěvníka.

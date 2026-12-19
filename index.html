@@ -277,6 +277,12 @@
           <button type="button" class="game-chip" data-game-pick="snake" aria-pressed="false">Had</button>
           <button type="button" class="game-chip" data-game-pick="gomoku" aria-pressed="false">Piškvorky</button>
           <button type="button" class="game-chip" data-game-pick="chess" aria-pressed="false">Šachy</button>
+          <button type="button" class="game-chip" data-game-pick="obvod" aria-pressed="false">Světelný obvod</button>
+          <button type="button" class="game-chip" data-game-pick="nadrazi" aria-pressed="false">Nádraží</button>
+          <button type="button" class="game-chip" data-game-pick="balon" aria-pressed="false">Balon</button>
+          <button type="button" class="game-chip" data-game-pick="pamet" aria-pressed="false">Paměť</button>
+          <button type="button" class="game-chip" data-game-pick="slovosber" aria-pressed="false">Slovosběr</button>
+          <button type="button" class="game-chip" data-game-pick="trezor" aria-pressed="false">Sejf</button>
         </div>
       </div>
 
@@ -403,6 +409,151 @@
           </aside>
         </div>
         <p class="game-help muted">Klikněte na figuru a pak na cílové pole. Šachy hrají bílí. Počítač hraje černé.</p>
+      </div>
+
+      <!-- Světelný obvod -->
+      <div class="game-card" data-game="obvod" hidden>
+        <div class="game-toolbar">
+          <div class="stat"><span class="stat-label">Level</span><strong id="obvod-level">1 / 8</strong></div>
+          <div class="stat"><span class="stat-label">Tahy</span><strong id="obvod-moves">0</strong></div>
+          <div class="stat"><span class="stat-label">Čas</span><strong id="obvod-time">0:00</strong></div>
+          <div class="stat"><span class="stat-label">Nejlepší</span><strong id="obvod-best">–</strong></div>
+          <button type="button" class="btn btn-ghost" id="obvod-restart">Znovu</button>
+        </div>
+        <div class="canvas-wrap puzzle-wrap">
+          <canvas id="obvod-canvas" width="560" height="560" aria-label="Hra Světelný obvod"></canvas>
+          <div class="game-overlay" id="obvod-overlay" hidden>
+            <strong id="obvod-overlay-title">Spojeno!</strong>
+            <span id="obvod-overlay-text">Level 1 · tahy: 0</span>
+            <button type="button" class="btn btn-primary" id="obvod-next">Další level</button>
+          </div>
+        </div>
+        <p class="game-help muted">Klikejte nebo ťukejte na dílky a otáčejte je, dokud se zelená zástrčka nespojí se žárovkou. Spojení svítí.</p>
+      </div>
+
+      <!-- Nádraží -->
+      <div class="game-card" data-game="nadrazi" hidden>
+        <div class="game-toolbar">
+          <div class="stat"><span class="stat-label">Skóre</span><strong id="nadrazi-score">0</strong></div>
+          <div class="stat"><span class="stat-label">Chyby</span><strong id="nadrazi-misses">0 / 3</strong></div>
+          <div class="stat"><span class="stat-label">Nejlepší</span><strong id="nadrazi-best">0</strong></div>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="nadrazi-canvas" width="900" height="420" aria-label="Hra Nádraží"></canvas>
+          <div class="game-overlay" id="nadrazi-overlay" hidden>
+            <strong id="nadrazi-overlay-title">Konec hry</strong>
+            <span id="nadrazi-overlay-text">Skóre: 0</span>
+            <button type="button" class="btn btn-primary" id="nadrazi-again">Hrát znovu</button>
+          </div>
+        </div>
+        <div class="nz-switch" role="group" aria-label="Přepínač výhybky">
+          <button type="button" class="btn btn-ghost nz-btn" data-nadrazi="1">Nástupiště 1</button>
+          <button type="button" class="btn btn-ghost nz-btn" data-nadrazi="2">Nástupiště 2</button>
+        </div>
+        <p class="game-help muted">Na vlaku je číslo nástupiště. Stiskněte tlačítko 1 nebo 2 (na klávesnici A/D nebo ←/→, mezerník přepne) a přehoďte výhybku, než vlak dojede k ní. Tři chyby = konec.</p>
+      </div>
+
+      <!-- Balon -->
+      <div class="game-card" data-game="balon" hidden>
+        <div class="game-toolbar">
+          <div class="stat"><span class="stat-label">Skóre</span><strong id="balon-score">0</strong></div>
+          <div class="stat"><span class="stat-label">Nejlepší</span><strong id="balon-best">0</strong></div>
+        </div>
+        <div class="canvas-wrap balon-wrap">
+          <canvas id="balon-canvas" width="480" height="640" aria-label="Hra Balon nad Vltavou"></canvas>
+          <div class="game-overlay" id="balon-overlay" hidden>
+            <strong id="balon-overlay-title">Konec letu</strong>
+            <span id="balon-overlay-text">Skóre: 0</span>
+            <button type="button" class="btn btn-primary" id="balon-again">Letět znovu</button>
+          </div>
+        </div>
+        <button type="button" class="btn btn-primary balon-burn" id="balon-burn">Hořák – drž a stoupej</button>
+        <p class="game-help muted">Držte tlačítko, mezerník, šipku nahoru nebo prst na plátně – balón stoupá, jinak klesá. Sbírejte lucerny a vyhýbejte se ptákům a dronům.</p>
+      </div>
+
+      <!-- Paměť -->
+      <div class="game-card" data-game="pamet" hidden>
+        <div class="game-toolbar">
+          <div class="stat"><span class="stat-label">Kolo</span><strong id="pamet-round">0</strong></div>
+          <div class="stat"><span class="stat-label">Nejlepší</span><strong id="pamet-best">0</strong></div>
+          <button type="button" class="btn btn-ghost" id="pamet-sound">Zvuk: zap</button>
+          <button type="button" class="btn btn-primary" id="pamet-start">Start</button>
+        </div>
+        <p class="pamet-status" id="pamet-status" role="status">Stiskněte Start a sledujte světla.</p>
+        <div class="pamet-wrap">
+          <div class="pamet-pads" id="pamet-pads" role="group" aria-label="Svítící pole">
+            <button type="button" class="pamet-pad p0" data-pad="0" aria-label="Pole 1"></button>
+            <button type="button" class="pamet-pad p1" data-pad="1" aria-label="Pole 2"></button>
+            <button type="button" class="pamet-pad p2" data-pad="2" aria-label="Pole 3"></button>
+            <button type="button" class="pamet-pad p3" data-pad="3" aria-label="Pole 4"></button>
+          </div>
+          <div class="game-overlay" id="pamet-overlay" hidden>
+            <strong id="pamet-overlay-title">Konec hry</strong>
+            <span id="pamet-overlay-text">Dosáhl jsi kola 1</span>
+            <button type="button" class="btn btn-primary" id="pamet-again">Hrát znovu</button>
+          </div>
+        </div>
+        <p class="game-help muted">Sledujte, která pole se rozsvítí, a pak je stiskněte ve stejném pořadí. Na klávesnici použijte 1–4. Každé kolo přidá jedno světlo. Chyba hru ukončí.</p>
+      </div>
+
+      <!-- Slovosběr -->
+      <div class="game-card" data-game="slovosber" hidden>
+        <div class="game-toolbar">
+          <div class="stat"><span class="stat-label">Skóre</span><strong id="slovosber-score">0</strong></div>
+          <div class="stat"><span class="stat-label">Čas</span><strong id="slovosber-time">1:30</strong></div>
+          <div class="stat"><span class="stat-label">Nejlepší</span><strong id="slovosber-best">0</strong></div>
+          <button type="button" class="btn btn-ghost" id="slovosber-quit">Vzdát</button>
+        </div>
+        <div class="sb-word" id="slovosber-word" aria-live="polite"><span class="sb-empty">Klikejte na písmena a skládejte slovo</span></div>
+        <div class="sb-letters" id="slovosber-letters" role="group" aria-label="Písmena"></div>
+        <div class="sb-actions">
+          <button type="button" class="btn btn-ghost" id="slovosber-clear">Smazat</button>
+          <button type="button" class="btn btn-primary" id="slovosber-submit">Odeslat</button>
+        </div>
+        <p class="sb-msg" id="slovosber-msg" role="status"></p>
+        <div class="sb-found" id="slovosber-found"></div>
+        <div class="game-overlay sb-overlay" id="slovosber-overlay" hidden>
+          <strong id="slovosber-overlay-title">Čas vypršel!</strong>
+          <span id="slovosber-overlay-text">Skóre: 0</span>
+          <span id="slovosber-overlay-words"></span>
+          <button type="button" class="btn btn-primary" id="slovosber-again">Hrát znovu</button>
+        </div>
+        <p class="game-help muted">Ze sedmi písmen skládejte česká slova (aspoň 3 písmena). Písmena se dají použít víckrát na různá slova. Za delší slovo je víc bodů. Čas: 90 sekund.</p>
+      </div>
+
+      <!-- Sejf -->
+      <div class="game-card" data-game="trezor" hidden>
+        <div class="game-toolbar">
+          <div class="stat"><span class="stat-label">Pokus</span><strong id="trezor-try">1 / 8</strong></div>
+          <div class="stat"><span class="stat-label">Skóre</span><strong id="trezor-score">0</strong></div>
+          <div class="stat"><span class="stat-label">Nejlepší</span><strong id="trezor-best">0</strong></div>
+          <button type="button" class="btn btn-ghost" id="trezor-new">Nový sejf</button>
+        </div>
+        <div class="tz-slots" id="trezor-slots" role="group" aria-label="Kód sejfu">
+          <button type="button" class="tz-slot" data-slot="0" aria-label="Políčko 1"></button>
+          <button type="button" class="tz-slot" data-slot="1" aria-label="Políčko 2"></button>
+          <button type="button" class="tz-slot" data-slot="2" aria-label="Políčko 3"></button>
+          <button type="button" class="tz-slot" data-slot="3" aria-label="Políčko 4"></button>
+        </div>
+        <div class="tz-palette" id="trezor-palette" role="group" aria-label="Barvy kódu">
+          <button type="button" class="tz-color" data-color="0" aria-label="Rubín"><span>◆</span></button>
+          <button type="button" class="tz-color" data-color="1" aria-label="Jantar"><span>●</span></button>
+          <button type="button" class="tz-color" data-color="2" aria-label="Smaragd"><span>▲</span></button>
+          <button type="button" class="tz-color" data-color="3" aria-label="Safír"><span>■</span></button>
+          <button type="button" class="tz-color" data-color="4" aria-label="Ametyst"><span>★</span></button>
+        </div>
+        <div class="tz-actions">
+          <button type="button" class="btn btn-ghost" id="trezor-clear">Smazat</button>
+          <button type="button" class="btn btn-primary" id="trezor-open">Odemknout</button>
+        </div>
+        <p class="tz-hint" id="trezor-hint" role="status"></p>
+        <div class="tz-history" id="trezor-history"></div>
+        <div class="game-overlay tz-overlay" id="trezor-overlay" hidden>
+          <strong id="trezor-overlay-title">Sejf otevřen!</strong>
+          <span id="trezor-overlay-text">Skóre: 0</span>
+          <button type="button" class="btn btn-primary" id="trezor-again">Hrát znovu</button>
+        </div>
+        <p class="game-help muted">Vyberte barvu a naplňte čtyři políčka, pak stiskněte Odemknout (Enter). Zelená = správná barva i místo, žlutá = správná barva na špatném místě. Uhodněte kód do 8 pokusů. Klávesy: 1–5 barvy, Backspace maže.</p>
       </div>
     </section>
 
@@ -682,6 +833,7 @@
 
   <script src="chess.js"></script>
   <script src="games.js"></script>
+  <script src="games-extra.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

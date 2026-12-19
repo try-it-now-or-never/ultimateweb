@@ -198,11 +198,33 @@ function setActiveGameChip(id) {
   });
 }
 
+function gameIdFromHash() {
+  const match = /^#hry\/([a-z0-9-]+)$/.exec(window.location.hash || '');
+  if (!match) return null;
+  const found = gameChips.find(chip => chip.dataset.gamePick === match[1]);
+  return found ? match[1] : null;
+}
+
+function openGame(id) {
+  setActiveGameChip(id);
+  if (window.UltimateGames) window.UltimateGames.show(id);
+}
+
 gameChips.forEach(chip => {
   chip.addEventListener('click', () => {
-    setActiveGameChip(chip.dataset.gamePick);
-    if (window.UltimateGames) window.UltimateGames.show(chip.dataset.gamePick);
+    const id = chip.dataset.gamePick;
+    openGame(id);
+    if (window.location.hash !== '#hry/' + id) {
+      try { window.location.hash = 'hry/' + id; } catch (_) { /* ignorovat */ }
+    }
   });
+});
+
+window.addEventListener('hashchange', () => {
+  const id = gameIdFromHash();
+  if (!id) return;
+  setTab('games');
+  openGame(id);
 });
 
 /* ============================================================
@@ -2585,4 +2607,9 @@ initClickEffects();
 renderCityBar();
 grantDailyReward();
 awardTabVisit('home');
-setTab('home');
+if (gameIdFromHash()) {
+  setTab('games');
+  openGame(gameIdFromHash());
+} else {
+  setTab('home');
+}
