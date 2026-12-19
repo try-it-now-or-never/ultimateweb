@@ -978,7 +978,7 @@
       canvas.addEventListener('touchend',e=>{
         for(const t of e.changedTouches){
           if(mod.joy.active && t.identifier===mod.joy.id){ mod.joy.active=false; mod.joy.vx=0; mod.joy.vy=0; }
-          if(mod.aimJoy.active && t.identifier===mod.aimJoy.id){ mod.aimJoy.active=false; }
+          if(mod.aimJoy.active && t.identifier===mod.joy.id){ mod.aimJoy.active=false; }
         }
       });
       // keyboard
