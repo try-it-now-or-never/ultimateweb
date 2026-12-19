@@ -1,0 +1,29 @@
+name: import-games
+on:
+  push:
+    paths:
+      - '.github/workflows/import-games.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download and verify
+        run: |
+          curl -s -L -X POST -o /tmp/uw.tar.gz https://temp.sh/AckfU/ultimateweb-games.tar.gz
+          echo "25b6418a7597557fa6f514f9131e1ed31e1f431a44242ecb5cc6decba3743708  /tmp/uw.tar.gz" | sha256sum -c -
+          rm -rf /tmp/uwx && mkdir -p /tmp/uwx
+          tar -xzf /tmp/uw.tar.gz -C /tmp/uwx
+          cp -a /tmp/uwx/. .
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add six new games (Svetelny obvod, Nadrazi, Balon, Pamet, Slovosber, Sejf)" || echo "no changes"
+          git push
