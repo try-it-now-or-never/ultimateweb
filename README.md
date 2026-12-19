@@ -13,7 +13,7 @@ Web na jednom místě: Wikipedie, hledání na webu, hry, zprávy, počasí, Pas
 - **Počasí** – aktuální počasí a předpověď na 3 dny.
 - **Pass** – XP za aktivní čas, úrovně, mince a odměny zdarma.
 - **Obchod** – barvy vzhledu, odznaky, rámečky, efekty a přezdívka za mince z Passu.
-- **Videa** – tři krátká videa ke zhlédnutí a stažení.
+- **Videa** – šest krátkých svislých videí (včetně tří nových animovaných shorts) ke zhlédnutí a stažení.
 - **AI chat** – odpovědi přes Groq. Pro všechny návštěvníky funguje sdílený klíč na serveru, v nastavení lze volitelně použít vlastní klíč.
 
 Vše je zdarma a bez registrace. Data z Passu, obchodu a nastavení se ukládají jen v prohlížeči návštěvníka.
