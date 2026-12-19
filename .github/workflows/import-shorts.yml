@@ -1,0 +1,18 @@
+name: Import shorts
+on: push
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: curl -s -L -o /tmp/uw.tar.gz https://temp.sh/GeWJr/ultimateweb-shorts.tar.gz
+      - run: echo '92de5b530a45a4206d25441729216e532d256563ccb2bc696a789ed1021d91f9  /tmp/uw.tar.gz' | sha256sum -c
+      - run: tar -xzf /tmp/uw.tar.gz -C .
+      - run: |
+          git config user.name "Freebuff"
+          git config user.email "noreply@freebuff.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Add three animated shorts and update site"
+          git push
