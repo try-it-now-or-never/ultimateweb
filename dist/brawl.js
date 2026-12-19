@@ -978,7 +978,7 @@
       canvas.addEventListener('touchend',e=>{
         for(const t of e.changedTouches){
           if(mod.joy.active && t.identifier===mod.joy.id){ mod.joy.active=false; mod.joy.vx=0; mod.joy.vy=0; }
-          if(mod.aimJoy.active && t.identifier===mod.joy.id){ mod.aimJoy.active=false; }
+          if(mod.aimJoy.active && t.identifier===mod.aimJoy.id){ mod.aimJoy.active=false; }
         }
       });
       // keyboard
@@ -997,7 +997,7 @@
       const restart=$('#brawl-restart'); if(restart) restart.addEventListener('click',()=>{ mod.over=false; $('#brawl-overlay').hidden=true; initMatch(); mod.start(); });
       const again=$('#brawl-again'); if(again) again.addEventListener('click',()=>{ mod.over=false; $('#brawl-overlay').hidden=true; initMatch(); mod.start(); });
       const msd=$('#brawl-mode-sd'); if(msd) msd.addEventListener('click',()=>{ mod.mode='sd'; msd.className='btn btn-primary'; $('#brawl-mode-bb').className='btn btn-ghost'; mod.over=false; $('#brawl-overlay').hidden=true; initMatch(); mod.start(); });
-      const mbb=$('#brawl-mode-bb'); if(mbb) mbb.addEventListener('click',()=>{ mod.mode='bb'; mbb.className='btn btn-primary'; $('#brawl-mode-sd').className='btn btn-ghost'; mod.over=false; $('#brawl-overlay').hidden=true; initMatch(); mod.start(); });
+      const mbb=$('#brawl-mode-bb'); if(mbb) mbb.addEventListener('click',()=>{ mod.mode='bb'; mbb.className='btn btn-primary'; $('#brawl-mode-bb').className='btn btn-ghost'; mod.over=false; $('#brawl-overlay').hidden=true; initMatch(); mod.start(); });
       // super button DOM? add floating button
       addFloatingButtons();
       mod.built=true;
