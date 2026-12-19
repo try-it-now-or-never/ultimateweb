@@ -283,6 +283,7 @@
           <button type="button" class="game-chip" data-game-pick="pamet" aria-pressed="false">Paměť</button>
           <button type="button" class="game-chip" data-game-pick="slovosber" aria-pressed="false">Slovosběr</button>
           <button type="button" class="game-chip" data-game-pick="trezor" aria-pressed="false">Sejf</button>
+          <button type="button" class="game-chip" data-game-pick="brawl" aria-pressed="false">Brawl</button>
         </div>
       </div>
 
@@ -554,6 +555,30 @@
           <button type="button" class="btn btn-primary" id="trezor-again">Hrát znovu</button>
         </div>
         <p class="game-help muted">Vyberte barvu a naplňte čtyři políčka, pak stiskněte Odemknout (Enter). Zelená = správná barva i místo, žlutá = správná barva na špatném místě. Uhodněte kód do 8 pokusů. Klávesy: 1–5 barvy, Backspace maže.</p>
+      </div>
+
+      <!-- Brawl -->
+      <div class="game-card" data-game="brawl" hidden>
+        <div class="game-toolbar">
+          <div class="stat"><span class="stat-label">Mód</span><strong id="brawl-mode">Showdown</strong></div>
+          <div class="stat"><span class="stat-label">Hráči</span><strong id="brawl-alive">10</strong></div>
+          <div class="stat"><span class="stat-label">Skóre</span><strong id="brawl-score">0 : 0</strong></div>
+          <button type="button" class="btn btn-ghost" id="brawl-restart">Restart</button>
+        </div>
+        <div class="brawl-modebar">
+          <button type="button" class="btn btn-primary" id="brawl-mode-sd">Sólo Showdown</button>
+          <button type="button" class="btn btn-ghost" id="brawl-mode-bb">Brawl Ball</button>
+        </div>
+        <div class="canvas-wrap brawl-wrap">
+          <canvas id="brawl-canvas" width="720" height="720" aria-label="Hra Brawl"></canvas>
+          <div class="game-overlay" id="brawl-overlay" hidden>
+            <strong id="brawl-overlay-title">Konec hry</strong>
+            <span id="brawl-overlay-text"></span>
+            <button type="button" class="btn btn-primary" id="brawl-again">Hrát znovu</button>
+          </div>
+        </div>
+        <div class="brawl-charpicker" id="brawl-charpicker"></div>
+        <p class="game-help muted">WASD = pohyb, myš = míření, klik/mezerník = útok, Q = Super. Na mobilu: joystick vlevo, tažením vpravo míříte a střílíte, tlačítka Útok/Super vpravo dole.</p>
       </div>
     </section>
 
@@ -834,6 +859,7 @@
   <script src="chess.js"></script>
   <script src="games.js"></script>
   <script src="games-extra.js"></script>
+  <script src="brawl.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
