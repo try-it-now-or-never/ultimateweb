@@ -1,1 +1,201 @@
-PLACEHOLDER
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7fd">
+  <meta name="description" content="KrÃ¡tkÃ¡ videa: Kluk, kterÃ½ dÄ›lÃ¡ videa, Å patnÃ© znÃ¡mky, ale zaÄne toÄit videa, a Zastavil Äas?.">
+  <title>Videa â€“ ultimateweb</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c5cff'/%3E%3Cpath d='M9 10h14M9 16h14M9 22h9' stroke='white' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('uw.theme');
+        document.documentElement.setAttribute('data-theme', theme === 'dark' ? 'dark' : 'light');
+        var accent = localStorage.getItem('uw.accent');
+        if (accent) document.documentElement.setAttribute('data-accent', accent);
+      } catch (e) { /* ignorovat */ }
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html" aria-label="ultimateweb â€“ Ãºvod">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h9"/>
+          </svg>
+        </span>
+        <span class="brand-name">ultimate<span>web</span></span>
+      </a>
+      <a class="btn btn-ghost video-back" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m12 19-7-7 7-7M19 12H5"/>
+        </svg>
+        ZpÄ›t na web
+      </a>
+    </div>
+  </header>
+
+  <main class="app">
+    <div class="video-wrap">
+      <div class="panel-head video-head">
+        <span class="hero-badge">Video</span>
+        <h1>Videa</h1>
+        <p class="muted">DevÄ›t krÃ¡tkÃ½ch svislÃ½ch videÃ­. PÅ™ehrÃ¡vejte pÅ™Ã­mo tady.</p>
+      </div>
+
+      <div class="video-list">
+        <article class="video-card">
+          <h2 class="video-title">Kluk, kterÃ½ dÄ›lÃ¡ videa</h2>
+          <div class="video-frame">
+            <video id="video-1" controls playsinline preload="metadata" width="720" height="1280">
+              <source src="video/kluk-youtuber.mp4" type="video/mp4">
+              VÃ¡Å¡ prohlÃ­Å¾eÄ neumÃ­ pÅ™ehrÃ¡t video. <a href="video/kluk-youtuber.mp4">StÃ¡hnÄ›te si ho</a>.
+            </video>
+          </div>
+          <div class="video-actions">
+            <button type="button" class="btn btn-primary" data-fullscreen="video-1">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/>
+              </svg>
+              <span class="video-fullscreen-label">CelÃ¡ obrazovka</span>
+            </button>
+            <a class="btn btn-ghost" href="video/kluk-youtuber.mp4" download="kluk-youtuber.mp4">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/>
+              </svg>
+              StÃ¡hnout
+            </a>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <h2 class="video-title">Å patnÃ© znÃ¡mky, ale zaÄne toÄit videa</h2>
+          <div class="video-frame">
+            <video id="video-2" controls playsinline preload="metadata" width="720" height="1280">
+              <source src="video/spatne-znamky.mp4" type="video/mp4">
+              VÃ¡Å¡ prohlÃ­Å¾eÄ neumÃ­ pÅ™ehrÃ¡t video. <a href="video/spatne-znamky.mp4">StÃ¡hnÄ›te si ho</a>.
+            </video>
+          </div>
+          <div class="video-actions">
+            <button type="button" class="btn btn-primary" data-fullscreen="video-2">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/>
+              </svg>
+              <span class="video-fullscreen-label">CelÃ¡ obrazovka</span>
+            </button>
+            <a class="btn btn-ghost" href="video/spatne-znamky.mp4" download="spatne-znamky.mp4">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/>
+              </svg>
+              StÃ¡hnout
+            </a>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <h2 class="video-title">Zastavil Äas?</h2>
+          <div class="video-frame">
+            <video id="video-3" controls playsinline preload="metadata" width="720" height="1280">
+              <source src="video/zastav-cas.mp4" type="video/mp4">
+              VÃ¡Å¡ prohlÃ­Å¾eÄ neumÃ­ pÅ™ehrÃ¡t video. <a href="video/zastav-cas.mp4">StÃ¡hnÄ›te si ho</a>.
+            </video>
+          </div>
+          <div class="video-actions">
+            <button type="button" class="btn btn-primary" data-fullscreen="video-3">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/>
+              </svg>
+              <span class="video-fullscreen-label">CelÃ¡ obrazovka</span>
+            </button>
+            <a class="btn btn-ghost" href="video/zastav-cas.mp4" download="zastav-cas.mp4">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/>
+              </svg>
+              StÃ¡hnout
+            </a>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <h2 class="video-title">NechoÄˆ domÃ»</h2>
+          <div class="video-frame">
+            <video id="video-4" controls playsinline preload="metadata" width="720" height="1280">
+              <source src="video/nechod-domu.mp4" type="video/mp4">
+              VÃ¡Å¡ prohlÃ­Å¾eÄ neumÃ­ pÅ™ehrÃ¡t video. <a href="video/nechod-domu.mp4">StÃ¡hnout si ho</a>.
+            </video>
+          </div>
+          <div class="video-actions">
+            <button type="button" class="btn btn-primary" data-fullscreen="video-4">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/>
+              </svg>
+              <span class="video-fullscreen-label">CelÃ¡ obrazovka</span>
+            </button>
+            <a class="btn btn-ghost" href="video/nechod-domu.mp4" download="nechod-domu.mp4">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/>
+              </svg>
+              StÃ¡hnout
+            </a>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <h2 class="video-title">StÃ­n, kterÃ½ mÄ™ pÅ™ebqÄˆl</h2>
+          <div class="video-frame">
+            <video id="video-5" controls playsinline preload="metadata" width="720" height="1280">
+              <source src="video/stin.mp4" type="video/mp4">
+              VÃ¡Å¡ prohlÃ­Å¾eÄ neumÃ­ pÅ™ehrÃ¡t video. <a href="video/stin.mp4">StÃ¡hnÄ›te si ho</a>.
+            </video>
+          </div>
+          <div class="video-actions">
+            <button type="button" class="btn btn-primary" data-fullscreen="video-5">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/>
+              </svg>
+              <span class="video-fullscreen-label">CelÃ¡ obrazovka</span>
+            </button>
+            <a class="btn btn-ghost" href="video/stin.mp4" download="stin.mp4">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/>
+              </svg>
+              StÃ¡hnout
+            </a>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <h2 class="video-title">PoslednÃ­ minuta</h2>
+          <div class="video-frame">
+            <video id="video-6" controls playsinline preload="metadata" width="720" height="1280">
+              <source src="video/posledni-minuta.mp4" type="video/mp4">
+              VAÅ¡ prohlÃ­Å¾eÄ neumÃ­ pÅ™ehrÃ¡t video. <a href="video/posledni-minuta.mp4">StÃ¡hnout si ho</a>.
+            </veodo>
+
+          <div class="video-actions">
+            <button type="button" class="btn btn-primary" data-fullscreen="video-6">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/>
+              </svg>
+              <span class="video-fullscreen-label">CelÃ¡ obrazovka</span>
+            </button>
+            <a class="btn btn-ghost" href="video/posledni-minuta.mp4" download="posledni-minuta.mp4">
+               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/>
+              </svg>
+              StÃ¡hnout
+            </a>
+          </div>
+        </article>
+
+
+        <article class="video-card">
+          <h2 class="video-title">ZprÃ¡va, kterÃ½ j±é´»’mel otevÅ™it</h2>
+          <div class="video-frame">
+            <video id="video-7" controls playsinline preload="metadata" width="720" height="1280">
+              <source src="video/zprava.mp4" type="video/mp4">
+              VAzahH›Ú0ëqo™q#H™][pëH1fYZ°è]šY[ËˆH™YHšY[ËŞœœ˜]˜K›\”İ0èZ±&İHÚHÏØO‹‚ˆİšY[Ï‚ˆÙ]‚ˆ]ˆÛ\ÜÏHšY[ËXXİ[ÛœÈ‚ˆ]Ûˆ\OH˜]ÛˆˆÛ\ÜÏH˜ˆ‹\š[X\Hˆ]KY[ØÜ™Y[HšY[ËMÈ‚ˆİ™ÈšY]Ğ›ŞHŒˆš[H››Û™Hˆİ›ÚÙOH˜İ\œ™[ÛÛÜˆˆİ›ÚÙK]ÚYHŒˆˆİ›ÚÙK[[™XØ\Hœ›İ[™ˆİ›ÚÙK[[™Z›Ú[Hœ›İ[™ˆ\šXKZY[HYH‚ˆ]H“NÒXLˆˆLˆŒÓLMˆÚØLˆˆHˆŒÓNŒRXLˆˆKL‹L‹LÓLMˆŒZØLˆˆ‹L‹LÈ‹Ï‚ˆÜİ™Ï‚ˆÜ[ˆÛ\ÜÏHšY[ËY[ØÜ™Y[‹[X™[Ù[0èHØœ˜^›İšØOÜÜ[‚ˆØ]Û‚ˆHÛ\ÜÏH˜ˆ‹YÚÜİˆ™YHšY[ËŞœœ˜]˜K›\ˆİÛ›ØYHœ˜]˜K›\‚ˆİ™ÈšY]Ğ›ŞHŒˆš[H››Û™Hˆİ›ÚÙOH˜İ\œ™[ÛÛÜˆˆİ›ÚÙK]ÚYHŒˆˆİ›ÚÙK[[™XØ\Hœ›İ[™ˆİ›ÚÙK[[™Z›Ú[Hœ›İ[™ˆ\šXKZY[HYH‚ˆ]H“LLˆİŒL›LMKMMMMNZMˆ‹Ï‚ˆÜİ™Ï‚ˆİ0èZ›İ]ˆØO‚ˆÙ]‚ˆØ\XÛO‚‚‚ˆ\XÛHÛ\ÜÏHšY[ËXØ\™‚ˆˆÛ\ÜÏHšY[Ë]]H”İ0ë[ˆ˜HØÚÙXÚÚ‚ˆ]ˆÛ\ÜÏHšY[ËYœ˜[YH‚ˆšY[ÈYHšY[ËNˆÛÛ›ÛÈ^\Ú[›[™H™[ØYH›Y]Y]HˆÚYHÌŒˆZYÚHŒL‚ˆÛİ\˜ÙHÜ˜ÏHšY[ËÜØÚÙK›\ˆ\OHšY[ËÛ\‚ˆ^˜Z&ö†Ì:Ü[æ\HÒæWVÜ:ÒY–V‡,:Bf–FVòâÆ‡&VcÒ'f–FVò÷66†öG’æ×B#å7L:†æ÷WB6’†óÂöâà¢Â÷fVöFóà ¢ÆF—b6Æ73Ò'f–FVòÖ7F–öç2#à¢Æ'WGFöâG—SÒ&'WGFöâ"6Æ73Ò&'Fâ'Fâ×&–Ö'’"FFÖgVÆÇ67&VVãÒ'f–FVòÓ‚#à¢Ç7frf–Wt&÷ƒÒ##B#B"f–ÆÃÒ&æöæR"7G&ö¶SÒ&7W'&VçD6öÆ÷""7G&ö¶R×v–GFƒÒ#""7G&ö¶RÖÆ–æV6Ò'&÷VæB"7G&ö¶RÖÆ–æV¦ö–ãÒ'&÷VæB"&–Ö†–FFVãÒ'G'VR#à¢ÇF‚CÒ$Ó‚4ƒV""Ó"'c4Ób6ƒ6"""'c4Ó‚#ƒV""Ó"Ó'bÓ4Ób#ƒ6"""Ó'bÓ2"óà¢Â÷7fsà¢Ç7â6Æ73Ò'f–FVòÖgVÆÇ67&VVâÖÆ&VÂ#ä6VÌ:ö'&¦÷f¶Â÷7ãà¢Âö'WGFöãà¢Æ6Æ73Ò&'Fâ'FâÖv†÷7B"‡&VcÒ'f–FVò÷66†öG’æ×B"F÷væÆöCÒ'66†öG’æ×B#à¢Ç7frf–Wt&÷ƒÒ##B#B"f–ÆÃÒ&æöæR"7G&ö¶SÒ&7W'&VçD6öÆ÷""7G&ö¶R×v–GFƒÒ#""7G&ö¶RÖÆ–æV6Ò'&÷VæB"7G&ö¶RÖÆ–æV¦ö–ãÒ'&÷VæB"&–Ö†–FFVãÒ'G'VR#à¢ÇF‚CÒ$Ó"7c&ÓBÓFÒÓBBÓBÓDÓB–ƒb"óà¢Â÷7fsà¢7L:†æ÷W@¢Âöà¢ÂöF—cà¢Âö'F–6ÆSà  ¢Æ'F–6ÆR6Æ73Ò'f–FVòÖ6&B#à¢Æƒ"6Æ73Ò'f–FVò×F—FÆR#å÷6ÆVFì:Ò§föæV³Âöƒ#à¢ÆF—b6Æ73Ò'f–FVòÖg&ÖR#à¢Çf–FVò–CÒ'f–FVòÓ’"6öçG&öÇ2Æ—6–æÆ–æR&VÆöCÒ&ÖWFFF"v–GFƒÒ#s#"†V–v‡CÒ##ƒ#à¢Ç6÷W&6R7&3Ò'f–FVò÷§föæV²æ×B"G—SÒ'f–FVòö×B#à¢dZ&ö†Ì:Ü[æ\HÒæWVÜ:ÒY–V‡,:Bf–FVòâÆ‡&VcÒ'f–FVò÷§föæV²æ×B#å7L:†æ÷WB6’†óÂöâà¢Â÷fVöFóà ¢ÆF—b6Æ73Ò'f–FVòÖ7F–öç2#à¢Æ'WGFöâG—SÒ&'WGFöâ"6Æ73Ò&'Fâ'Fâ×&–Ö'’"FFÖgVÆÇ67&VVãÒ'f–FVòÓ’#à¢Ç7frf–Wt&÷ƒÒ##B#B"f–ÆÃÒ&æöæR"7G&ö¶SÒ&7W'&VçD6öÆ÷""7G&ö¶R×v–GFƒÒ#""7G&ö¶RÖÆ–æV6Ò'&÷VæB"7G&ö¶RÖÆ–æV¦ö–ãÒ'&÷VæB"&–Ö†–FFVãÒ'G'VR#à¢ÇF‚CÒ$Ó‚4ƒV""Ó"'c4Ób6ƒ6"""'c4Ó‚#ƒV""Ó"Ó'bÓ4Ób#ƒ6"""Ó'bÓ2"óà¢Â÷7fsà¢Ç7â6Æ73Ò'f–FVòÖgVÆÇ67&VVâÖÆ&VÂ#ä6VÌ:ö'&¦÷f¶Â÷7ãà¢Âö'WGFöãà¢Æ6Æ73Ò&'Fâ'FâÖv†÷7B"‡&VcÒ'f–FVò÷§föæV²æ×B"F÷væÆöCÒ'§föæV²æ×B#à¢Ç7frf–Wt&÷ƒÒ##B#B"f–ÆÃÒ&æöæR"7G&ö¶SÒ&7W'&VçD6öÆ÷""7G&ö¶R×v–GFƒÒ#""7G&ö¶RÖÆ–æV6Ò'&÷VæB"7G&ö¶RÖÆ–æV¦ö–ãÒ'&÷VæB"&–Ö†–FFVãÒ'G'VR#à¢ÇF‚CÒ$Ó"7c&ÓBÓFÒÓBBÓBÓDÓB–ƒb"óà¢Â÷7fsà¢7L:†æ÷W@¢Âöà¢ÂöF—cà¢Âö'F–6ÆSà  ¢ÂöF—cà ¢ÆF—b6Æ73Ò'f–FVòÖÆ—7B"7G–ÆSÒ&Ö&v–â×F÷£'&VÓ²#à¢Æ'F–6ÆR6Æ73Ò'f–FVòÖ6&B#à¢Æƒ"6Æ73Ò'f–FVò×F—FÆR#ä6òf\ZR6RvòWFöÖF—¦÷fBL:Ö'’“Âöƒ#à¢ÆF—b6Æ73Ò'f–FVòÖg&ÖR"7G–ÆSÒ&7V7B×&F–ó£bó“²#à¢Çf–FVò–CÒ'f–FVòÓ"6öçG&öÇ2Æ—6–æÆ–æR&VÆöCÒ&ÖWFFF"v–GFƒÒ##ƒ"†V–v‡CÒ#s##à¢Ç6÷W&6R7&3Ò'f–FVòöWFöÖF—¦6RÖ’æ×B"G—SÒ'f–FVòö×B#à¢dZ&ö†Ì:Ü[æ\HÒæWVÜ:ÒY–V‡,:Bf–FVòâÆ‡&VcÒ'f–FVòöWFöÖF—¦6RÖ’æ×B#å7L:†æ÷WB6’†óÂöâà¢Â÷f–FVóà¢ÂöF—cà¢ÆF—b6Æ73Ò'f–FVòÖ7F–öç2#à¢Æ'WGFöâG—SÒ&'WGFöâ"6Æ73Ò&'Fâ'Fâ×&–Ö'’"FFÖgVÆÇ67&VVãÒ'f–FVòÓ#à¢Ç7frf–Wt&÷ƒÒ##B#B"f–ÆÃÒ&æöæR"7G&ö¶SÒ&7W'&VçD6öÆ÷""7G&ö¶R×v–GFƒÒ#""7G&ö¶RÖÆ–æV6Ò'&÷VæB"7G&ö¶RÖÆ–æV¦ö–ãÒ'&÷VæB"&–Ö†–FFVãÒ'G'VR#à¢ÇF‚CÒ$Ó‚4ƒV""Ó"'c4Ób6ƒ6"""'c4Ó‚#ƒV""Ó"Ó'bÓ4Ób#ƒ6"""Ó'bÓ2"óà¢Â÷7fsà¢Ç7â6Æ73Ò'f–FVòÖgVÆÇ67&VVâÖÆ&VÂ#ä6VÌ:ö'&¦÷f¶Â÷7ãà¢Âö'WGFöãà¢Æ6Æ73Ò&'Fâ'FâÖv†÷7B"‡&VcÒ'f–FVòöWFöÖF—¦6RÖ’æ×B"F÷væÆöCÒ&WFöÖF—¦6RÖ’æ×B#à¢Ç7frf–Wt&÷ƒÒ##B#B"f–ÆÃÒ&æöæR"7G&ö¶SÒ&7W'&VçD6öÆ÷""7G&ö¶R×v–GFƒÒ#""7G&ö¶RÖÆ–æV6Ò'&÷VæB"7G&ö¶RÖÆ–æV¦ö–ãÒ'&÷VæB"&–Ö†–FFVãÒ'G'VR#à¢ÇF‚CÒ$Ó"7c&ÓBÓFÒÓBBÓBÓDÓB–ƒb"óà¢Â÷7fsà¢7L:†æ÷W@¢Âöà¢ÂöF—cà¢Âö'F–6ÆSà¢ÂöF—cà ¢Ç6Æ73Ò'f–FVòÖæ÷FR#åf–FV6RY–V‡,:f¬:Ò¢Fö†÷FòvV'Râæ–26RæW÷<:ÖÌ:æ6—¬:Ò6W'fW"ãÂ÷à¢ÂöF—cà¢ÂöÖ–ãà ¢Ç67&—Cà¢†gVæ7F–öâ‚’°¢gVæ7F–öâ—4gVÆÇ67&VVâ‡f–FVò’°¢&WGW&âFö7VÖVçBægVÆÇ67&VVäVÆVÖVçBÓÓÒf–FVòÇÂFö7VÖVçBçvV&¶—DgVÆÇ67&VVäVÆVÖVçBÓÓÒf–FVó°¢Ğ ¢gVæ7F–öâ7–æ4Æ&VÇ2‚’°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚u¶FFÖgVÆÇ67&VVåÒr’æf÷$V6‚†gVæ7F–öâ†'WGFöâ’°¢f"f–FVòÒFö7VÖVçBævWDVÆVÖVçD'”–B†'WGFöâæFF6WBægVÆÇ67&VVâ“°¢f"Æ&VÂÒ'WGFöâçVW'•6VÆV7F÷"‚rçf–FVòÖgVÆÇ67&VVâÖÆ&VÂr“°¢–b†Æ&VÂ’Æ&VÂçFW‡D6öçFVçBÒ—4gVÆÇ67&VVâ‡f–FVò’òu¦lYœ:×B6VÆ÷Rö'&¦÷f·Rr¢t6VÌ:ö'&¦÷f¶s°¢Ò“°¢Ğ ¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚u¶FFÖgVÆÇ67&VVåÒr’æf÷$V6‚†gVæ7F–öâ†'WGFöâ’°¢f"f–FVòÒFö7VÖVçBævWDVÆVÖVçD'”–B†'WGFöâæFF6WBægVÆÇ67&VVâ“°¢f"Æ&VÂÒ'WGFöâçVW'•6VÆV7F÷"‚rçf–FVòÖgVÆÇ67&VVâÖÆ&VÂr“°¢–b‚f–FVò’&WGW&ã° ¢'WGFöâæFDWfVçDÆ—7FVæW"‚v6Æ–6²rÂgVæ7F–öâ‚’°¢–b†—4gVÆÇ67&VVâ‡f–FVò’’°¢–b†Fö7VÖVçBæW†—DgVÆÇ67&VVâ’Fö7VÖVçBæW†—DgVÆÇ67&VVâ‚“°¢VÇ6R–b†Fö7VÖVçBçvV&¶—DW†—DgVÆÇ67&VVâ’Fö7VÖVçBçvV&¶—DW†—DgVÆÇ67&VVâ‚“°¢&WGW&ã°¢Ğ¢–b‡f–FVòç&WVW7DgVÆÇ67&VVâ’°¢f–FVòç&WVW7DgVÆÇ67&VVâ‚’æ6F6‚†gVæ7F–öâ‚’°¢–b†Æ&VÂ’Æ&VÂçFW‡D6öçFVçBÒt6VÌ:ö'&¦÷f¶æVì:ÒF÷7GWì:s°¢Ò“°¢ÒVÇ6R–b‡f–FVòçvV&¶—DVçFW$gVÆÇ67&VVâ’°¢f–FVòçvV&¶—DVçFW$gVÆÇ67&VVâ‚“°¢ÒVÇ6R–b‡f–FVòçvV&¶—E&WVW7DgVÆÇ67&VVâ’°¢f–FVòçvV&¶—E&WVW7DgVÆÇ67&VVâ‚“°¢ÒVÇ6R–b†Æ&VÂ’°¢Æ&VÂçFW‡D6öçFVçBÒt6VÌ:ö'&¦÷f¶æVì:ÒF÷7GWì:s°¢Ğ¢Ò“°¢Ò“° ¢Fö7VÖVçBæFDWfVçDÆ—7FVæW"‚vgVÆÇ67&VVæ6†ævRrÂ7–æ4Æ&VÇ2“°¢Fö7VÖVçBæFDWfVçDÆ—7FVæW"‚wvV&¶—FgVÆÇ67&VVæ6†ævRrÂ7–æ4Æ&VÇ2“°¢Ò’‚“°¢Â÷67&—Cà£Âö&öG“à£Âö‡FÖÃà
