@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0f1a">
+  <title>Benji Bunny and the Lost Rainbow</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; background: #0b0f1a; color: #fff; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    body { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px; gap: 12px; min-height: 100vh; }
+    h1 { font-size: 1.25rem; text-align: center; line-height: 1.3; }
+    .player { width: 100%; max-width: 100%; }
+    video { width: 100%; height: auto; max-height: 70vh; display: block; border-radius: 10px; background: #000; }
+    .fs { padding: 10px 20px; font-size: 1rem; border: 0; border-radius: 8px; background: #7c5cff; color: #fff; cursor: pointer; }
+    .fs:active { opacity: 0.85; }
+    @media (max-width: 400px) { h1 { font-size: 1.1rem; } }
+  </style>
+</head>
+<body>
+  <h1>Benji Bunny and the Lost Rainbow</h1>
+  <div class="player">
+    <video id="v" controls playsinline preload="metadata">
+      <source src="video/kids-pohadka.mp4" type="video/mp4">
+      Your browser cannot play this video.
+    </video>
+  </div>
+  <button class="fs" id="fsBtn" type="button">Fullscreen</button>
+  <script>
+    (function () {
+      var v = document.getElementById('v');
+      var b = document.getElementById('fsBtn');
+      b.addEventListener('click', function () {
+        if (document.fullscreenElement) {
+          if (document.exitFullscreen) document.exitFullscreen();
+          return;
+        }
+        if (v.requestFullscreen) {
+          v.requestFullscreen().catch(function () {});
+        } else if (v.webkitEnterFullscreen) {
+          v.webkitEnterFullscreen();
+        } else if (v.webkitRequestFullscreen) {
+          v.webkitRequestFullscreen();
+        }
+      });
+      function sync() {
+        b.textContent = document.fullscreenElement ? 'Exit fullscreen' : 'Fullscreen';
+      }
+      document.addEventListener('fullscreenchange', sync);
+      document.addEventListener('webkitfullscreenchange', sync);
+    })();
+  </script>
+</body>
+</html>
